@@ -1,7 +1,14 @@
 {
   "discovered": {},
   "initialized": true,
-  "pending_available": {},
+  "pending_available": {
+    "https://www.mathogames.cl/consolas-switch-2/2576-consola-nintendo-switch-2-the-legend-of-zelda-40th-anniversary-singapur-version.html": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":779990,\"title\":\"Consola Nintendo Switch 2 – The Legend of Zelda 40th Anniversary Singapur Version\"}",
+      "first_seen_at": "2026-12-16T10:00:53.000Z",
+      "last_seen_at": "2026-12-16T10:00:53.000Z"
+    }
+  },
   "retailer_discovered": {
     "https://www.falabella.com/falabella-cl/product/159555264/consola-nintendo-switch-2-256gb-the-legend-of-zelda-40-aniversario-edicion-especial": {
       "found_at": "2026-11-15T15:20:53.900Z",
@@ -44,6 +51,12 @@
       "url": "https://www.falabella.com/falabella-cl/product/160502305/pack-nintendo-switch-2-256gb-zelda-40-aniversario-control-pro-negro",
       "retailer": "Falabella",
       "found_at": "2026-11-25T00:05:53.900Z"
+    },
+    "https://www.mathogames.cl/consolas-switch-2/2576-consola-nintendo-switch-2-the-legend-of-zelda-40th-anniversary-singapur-version.html": {
+      "name": "Mathogames · búsqueda",
+      "url": "https://www.mathogames.cl/consolas-switch-2/2576-consola-nintendo-switch-2-the-legend-of-zelda-40th-anniversary-singapur-version.html",
+      "retailer": "Mathogames",
+      "found_at": "2026-12-16T10:00:53.000Z"
     }
   },
   "social_discovered": {},
@@ -63,10 +76,10 @@
       "snapshot": {
         "http": 200,
         "status": "unavailable",
-        "price_clp": null,
+        "price_clp": 689990,
         "title": "Preventa Consola Nintendo Switch 2 – The Legend of Zelda 40th Anniversary &#8211; Play Service Talca &#8211; Videojuegos y consolas"
       },
-      "last_changed_at": "2026-12-07T02:01:53.000Z"
+      "last_changed_at": "2026-12-16T10:00:53.000Z"
     },
     "https://www.falabella.com/falabella-cl/product/159555264/consola-nintendo-switch-2-256gb-the-legend-of-zelda-40-aniversario-edicion-especial": {
       "name": "Falabella · catálogo",
