@@ -1,7 +1,38 @@
 {
   "discovered": {},
   "initialized": true,
-  "pending_available": {},
+  "pending_available": {
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
+      "first_seen_at": "2026-12-22T16:40:53.000Z",
+      "last_seen_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":899990,\"title\":\"Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
+      "first_seen_at": "2026-12-22T16:40:53.000Z",
+      "last_seen_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161531485/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":879990,\"title\":\"Pack Consola Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
+      "first_seen_at": "2026-12-22T16:40:53.000Z",
+      "last_seen_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://www.paris.cl/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario-MKKAKJ7WON.html/": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\\\\\"}",
+      "first_seen_at": "2026-12-22T16:40:53.000Z",
+      "last_seen_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://www.paris.cl/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario-MKKAKJ7WON.html": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
+      "first_seen_at": "2026-12-22T16:40:53.000Z",
+      "last_seen_at": "2026-12-22T16:40:53.000Z"
+    }
+  },
   "retailer_discovered": {
     "https://www.falabella.com/falabella-cl/product/159555264/consola-nintendo-switch-2-256gb-the-legend-of-zelda-40-aniversario-edicion-especial": {
       "found_at": "2026-11-15T15:20:53.900Z",
@@ -50,6 +81,36 @@
       "url": "https://www.mathogames.cl/consolas-switch-2/2576-consola-nintendo-switch-2-the-legend-of-zelda-40th-anniversary-singapur-version.html",
       "retailer": "Mathogames",
       "found_at": "2026-12-16T10:00:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161531485/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada": {
+      "name": "Falabella · búsqueda",
+      "url": "https://www.falabella.com/falabella-cl/product/161531485/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada",
+      "retailer": "Falabella",
+      "found_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://www.paris.cl/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario-MKKAKJ7WON.html/": {
+      "name": "Paris · búsqueda",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario-MKKAKJ7WON.html/",
+      "retailer": "Paris",
+      "found_at": "2026-12-22T16:40:53.000Z"
+    },
+    "https://www.paris.cl/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario-MKKAKJ7WON.html": {
+      "name": "Paris · búsqueda",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario-MKKAKJ7WON.html",
+      "retailer": "Paris",
+      "found_at": "2026-12-22T16:40:53.000Z"
     }
   },
   "social_discovered": {},
