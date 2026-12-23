@@ -1489,6 +1489,12 @@
       "signature": "{\"status\":\"available\",\"price_clp\":899990,\"title\":\"Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
       "first_seen_at": "2026-12-23T03:20:53.000Z",
       "last_seen_at": "2026-12-23T03:20:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/160813508/consola-nintendo-switch-2-zelda-40th-aniv-edition-eu": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":979990,\"title\":\"Consola Switch 2 - Zelda: 40th Aniv. Edition (EU)\"}",
+      "first_seen_at": "2026-12-23T03:22:53.000Z",
+      "last_seen_at": "2026-12-23T03:22:53.000Z"
     }
   },
   "retailer_discovered": {
@@ -3069,6 +3075,12 @@
       "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=f9b60db0f&_ss=e",
       "retailer": "Bestmart",
       "found_at": "2026-12-23T03:20:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/160813508/consola-nintendo-switch-2-zelda-40th-aniv-edition-eu": {
+      "name": "Falabella · catálogo",
+      "url": "https://www.falabella.com/falabella-cl/product/160813508/consola-nintendo-switch-2-zelda-40th-aniv-edition-eu",
+      "retailer": "Falabella",
+      "found_at": "2026-12-23T03:22:53.000Z"
     }
   },
   "social_discovered": {},
