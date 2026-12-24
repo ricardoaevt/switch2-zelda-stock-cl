@@ -4405,6 +4405,12 @@
       "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
       "first_seen_at": "2026-12-24T16:45:53.000Z",
       "last_seen_at": "2026-12-24T16:45:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=a11b7b3d6&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
+      "first_seen_at": "2026-12-24T16:50:53.000Z",
+      "last_seen_at": "2026-12-24T16:50:53.000Z"
     }
   },
   "retailer_discovered": {
@@ -9735,6 +9741,12 @@
       "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=67817cf83&_ss=e",
       "retailer": "Bestmart",
       "found_at": "2026-12-24T16:45:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=a11b7b3d6&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=a11b7b3d6&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-24T16:50:53.000Z"
     }
   },
   "social_discovered": {},
