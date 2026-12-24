@@ -4039,6 +4039,36 @@
       "signature": "{\"status\":\"available\",\"price_clp\":899990,\"title\":\"Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
       "first_seen_at": "2026-12-24T13:55:53.000Z",
       "last_seen_at": "2026-12-24T13:55:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=db9f6b89a&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
+      "first_seen_at": "2026-12-24T14:00:53.000Z",
+      "last_seen_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=db9f6b89a&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":899990,\"title\":\"Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
+      "first_seen_at": "2026-12-24T14:00:53.000Z",
+      "last_seen_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161227149/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":829990,\"title\":\"Consola Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
+      "first_seen_at": "2026-12-24T14:00:53.000Z",
+      "last_seen_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161101583/consola-nintendo-switch-2-256gb-zelda-40-aniversario-sandisk-microsd-express-256gb-verde": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":987990,\"title\":\"Consola Switch 2 256GB Zelda 40 Aniversario + SanDisk microSD Express 256GB - Verde\"}",
+      "first_seen_at": "2026-12-24T14:00:53.000Z",
+      "last_seen_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161101348/consola-nintendo-switch-2-zelda-40-aniversario-hyrule-warriors-age-of-imprisonment-verde": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":978990,\"title\":\"Consola Switch 2 Zelda 40 Aniversario + Hyrule Warriors Age of Imprisonment - Verde\"}",
+      "first_seen_at": "2026-12-24T14:00:53.000Z",
+      "last_seen_at": "2026-12-24T14:00:53.000Z"
     }
   },
   "retailer_discovered": {
@@ -8985,6 +9015,36 @@
       "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=b3bb36cdb&_ss=e",
       "retailer": "Bestmart",
       "found_at": "2026-12-24T13:55:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=db9f6b89a&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=db9f6b89a&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=db9f6b89a&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=db9f6b89a&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161227149/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario": {
+      "name": "Falabella · búsqueda",
+      "url": "https://www.falabella.com/falabella-cl/product/161227149/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario",
+      "retailer": "Falabella",
+      "found_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161101583/consola-nintendo-switch-2-256gb-zelda-40-aniversario-sandisk-microsd-express-256gb-verde": {
+      "name": "Falabella · búsqueda",
+      "url": "https://www.falabella.com/falabella-cl/product/161101583/consola-nintendo-switch-2-256gb-zelda-40-aniversario-sandisk-microsd-express-256gb-verde",
+      "retailer": "Falabella",
+      "found_at": "2026-12-24T14:00:53.000Z"
+    },
+    "https://www.falabella.com/falabella-cl/product/161101348/consola-nintendo-switch-2-zelda-40-aniversario-hyrule-warriors-age-of-imprisonment-verde": {
+      "name": "Falabella · búsqueda",
+      "url": "https://www.falabella.com/falabella-cl/product/161101348/consola-nintendo-switch-2-zelda-40-aniversario-hyrule-warriors-age-of-imprisonment-verde",
+      "retailer": "Falabella",
+      "found_at": "2026-12-24T14:00:53.000Z"
     }
   },
   "social_discovered": {},
@@ -9114,20 +9174,20 @@
       "snapshot": {
         "http": 200,
         "status": "available",
-        "price_clp": 1093970,
+        "price_clp": 1039990,
         "title": "Pack Switch 2 256GB Zelda 40 Aniv. + Control Pro + Ocarina of Time"
       },
-      "last_changed_at": "2026-11-24T19:35:53.900Z"
+      "last_changed_at": "2026-12-24T14:00:53.000Z"
     },
     "https://www.falabella.com/falabella-cl/product/160502305/pack-nintendo-switch-2-256gb-zelda-40-aniversario-control-pro-negro": {
       "name": "Falabella · búsqueda",
       "snapshot": {
         "http": 200,
         "status": "available",
-        "price_clp": 994980,
+        "price_clp": 945990,
         "title": "Pack Switch 2 256GB Zelda 40 Aniversario + Control Pro Negro"
       },
-      "last_changed_at": "2026-11-25T00:10:53.900Z"
+      "last_changed_at": "2026-12-24T14:00:53.000Z"
     },
     "https://www.mathogames.cl/consolas-switch-2/2576-consola-nintendo-switch-2-the-legend-of-zelda-40th-anniversary-singapur-version.html": {
       "name": "Mathogames · búsqueda",
