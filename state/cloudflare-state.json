@@ -1,5 +1,11 @@
 {
-  "discovered": {},
+  "discovered": {
+    "https://www.paris.cl/listas/nintendo-switch/": {
+      "name": "paris.cl",
+      "url": "https://www.paris.cl/listas/nintendo-switch/",
+      "found_at": "2026-12-24T11:15:53.000Z"
+    }
+  },
   "initialized": true,
   "pending_available": {
     "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=01c59bc19&_ss=e": {
@@ -9924,6 +9930,16 @@
         "title": "Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada"
       },
       "last_changed_at": "2026-12-24T11:10:53.000Z"
+    },
+    "https://www.paris.cl/listas/nintendo-switch/": {
+      "name": "paris.cl",
+      "snapshot": {
+        "http": 200,
+        "status": "available",
+        "price_clp": 949990,
+        "title": "Pack Consola Switch 2 Zelda 40 Aniversario + Ocarina of Time"
+      },
+      "last_changed_at": "2026-12-24T11:15:53.000Z"
     }
   },
   "version": 1,
