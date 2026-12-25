@@ -5155,6 +5155,18 @@
       "signature": "{\"status\":\"available\",\"price_clp\":899990,\"title\":\"Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
       "first_seen_at": "2026-12-25T03:30:53.000Z",
       "last_seen_at": "2026-12-25T03:30:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=c236ea09f&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":849990,\"title\":\"Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario\"}",
+      "first_seen_at": "2026-12-25T03:45:53.000Z",
+      "last_seen_at": "2026-12-25T03:45:53.000Z"
+    },
+    "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=c236ea09f&_ss=e": {
+      "count": 1,
+      "signature": "{\"status\":\"available\",\"price_clp\":899990,\"title\":\"Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Carátula Metalizada\"}",
+      "first_seen_at": "2026-12-25T03:45:53.000Z",
+      "last_seen_at": "2026-12-25T03:45:53.000Z"
     }
   },
   "retailer_discovered": {
@@ -11559,6 +11571,18 @@
       "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=2fc63bae3&_ss=e",
       "retailer": "Bestmart",
       "found_at": "2026-12-25T03:35:53.000Z"
+    },
+    "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=c236ea09f&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario?_pos=1&_psq=zelda+40+aniversario&_psid=c236ea09f&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-25T03:45:53.000Z"
+    },
+    "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=c236ea09f&_ss=e": {
+      "name": "Bestmart · búsqueda",
+      "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada?_pos=2&_psq=zelda+40+aniversario&_psid=c236ea09f&_ss=e",
+      "retailer": "Bestmart",
+      "found_at": "2026-12-25T03:45:53.000Z"
     }
   },
   "social_discovered": {},
