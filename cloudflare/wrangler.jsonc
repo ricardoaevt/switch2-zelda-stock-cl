@@ -11,7 +11,7 @@
     "required": ["GITHUB_TOKEN"]
   },
   "triggers": {
-    "crons": ["* * * * *"]
+    "crons": []
   },
   "vars": {
     "GITHUB_OWNER": "ricardoaevt",
